@@ -24,3 +24,6 @@ Requires an installed Cantonese speech synthesis voice. No English fallback. Que
 
 ## V1.3
 Clinical charts refreshed for live and demonstration modes: latest observations, clearer axes, distinct markers, tap-to-read values and expandable data tables. Dashed bridges between vital measurements up to seven days apart; no inferred values. No backend changes.
+
+
+V1.4: responsive report cards, medication comparison, important-record detail disclosure; same data and API.
