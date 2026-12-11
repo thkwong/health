@@ -18,3 +18,9 @@
 ## V1.1 教學示範
 正式 App → 設定及備份 → 開啟教學示範。可載入內置 30 日假資料，或上載 JSON 範本格式（records/events）。獨立 demo.html 只用記憶體，禁止網絡 API、唔讀寫正式健康資料，重新載入會清空。退出示範返回正式 App。請勿將假資料匯入正式還原功能。
 主畫面圖示已更新為提供嘅原圖；舊捷徑可能需移除再加入。
+
+## V1.2 Cantonese speech
+Requires an installed Cantonese speech synthesis voice. No English fallback. Questions are spoken first, then answer labels without numeric prefixes. Test on the target phone; browser autoplay restrictions may require tapping Read aloud.
+
+## V1.3
+Clinical charts refreshed for live and demonstration modes: latest observations, clearer axes, distinct markers, tap-to-read values and expandable data tables. Dashed bridges between vital measurements up to seven days apart; no inferred values. No backend changes.
